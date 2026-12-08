@@ -1,88 +1,36 @@
-# ✅ Task List - Laravel Project
+# Task List
 
-A fully functional **Task Management System** built with Laravel 11, developed step-by-step following a complete Laravel course.
+A Laravel 10 web application for managing a paginated list of tasks.
 
-This project demonstrates real-world Laravel concepts including routing, database management, CRUD operations, validation, authentication basics, and UI styling using Tailwind CSS.
+## Features
 
----
+- View tasks in a paginated list
+- Create, edit, show, and delete tasks
+- Toggle a task's completed state
+- Validate task title and description fields
 
-## 📌 Project Overview
+## Tech stack
 
-This Task List application allows users to:
+- Laravel 10
+- PHP 8.1+
+- MySQL or another Laravel-supported database
+- Laravel Vite tooling
 
-- Create tasks
-- Edit existing tasks
-- Delete tasks
-- Toggle task completion state
-- View paginated task list
-- Manage tasks with clean UI
-- Handle validation and error messages
+## Setup
 
----
-
-## 🚀 Features
-
-### 🗂 Task Management
-- Create new tasks
-- Edit tasks
-- Delete tasks
-- Mark tasks as completed / pending
-- Pagination support for large task lists
-
----
-
-### 🧠 Backend Features (Laravel Core)
-
-- Routing system
-- Blade templates
-- Layout inheritance
-- Controllers & Models
-- Migrations & Seeders
-- Form Requests validation
-- Mass assignment protection
-- Route model binding
-- Session handling
-- Flash messages system
-
----
-
-### 🎨 Frontend Features
-
-- Blade UI components
-- Tailwind CSS styling
-- Reusable Blade subviews
-- Responsive task interface
-- Alpine.js integration for interactivity
-
----
-
-## 🧱 Tech Stack
-
-- Laravel 11
-- MySQL
-- Blade Templates
-- Tailwind CSS
-- Alpine.js
-- Docker (MySQL environment setup)
-- PHP 8+
-
----
-
-## 📁 Project Structure
-
-```
-Task List Application
-
-Routes
-  ↓
-Controllers
-  ↓
-Models (Task)
-  ↓
-Migrations
-  ↓
-Blade Views
-  ↓
-UI (Tailwind + Alpine.js)
+```bash
+git clone https://github.com/mohamedgamal22001/task-list.git
+cd task-list
+composer install
+cp .env.example .env
+php artisan key:generate
 ```
 
+Set the database connection in `.env`, then run:
+
+```bash
+php artisan migrate
+npm install
+npm run build
+php artisan serve
+```
